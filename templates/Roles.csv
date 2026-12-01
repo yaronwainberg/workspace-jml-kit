@@ -1,0 +1,4 @@
+Role,OU Path,Groups,Job Title,Department
+Support Engineer,/Employees/Support,"support@example.com, helpdesk@example.com",Support Engineer,Customer Success
+Sales Manager,/Employees/Sales,"sales@example.com, sales-leads@example.com",Sales Manager,Sales
+Software Engineer,/Employees/Engineering,"eng@example.com, github-users@example.com",Software Engineer,R&D
